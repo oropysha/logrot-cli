@@ -1,0 +1,7 @@
+[project]
+name = "logrot-cli"
+version = "0.1.0"
+description = "Rotate nginx access logs by size and gzip the closed files."
+authors = [{ name = "oropysha" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
